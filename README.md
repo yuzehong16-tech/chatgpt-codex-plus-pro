@@ -188,4 +188,6 @@ AI 正在成为新的生产力工具。
 
 觉得本文对你有帮助，欢迎交流。
 
-需要chatgpt codex plus pro代订阅充值，QQ微信：532861884
+需要chatgpt codex plus pro代订阅充值，可以访问https://codexpro.vip
+
+
