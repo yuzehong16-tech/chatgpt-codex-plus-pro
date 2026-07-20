@@ -20,6 +20,8 @@ Codex 可以理解为一个能够直接操作代码项目的 AI 助手。
 
 很多以前需要程序员完成的工作，现在都可以交给 Codex 辅助完成。
 
+<mark><strong>如果你是国内用户，需要了解 chatgpt plus/Pro Codex相关代充值订阅会员支持，可以查看：https://codexpro.vip/</strong></mark>
+
 ---
 
 ## 我主要怎么使用 Codex
@@ -186,8 +188,6 @@ AI 正在成为新的生产力工具。
 
 ---
 
-觉得本文对你有帮助，欢迎交流。
-
-需要chatgpt codex plus pro代订阅充值，可以访问https://codexpro.vip
+<mark><strong>如果你是国内用户，需要了解 chatgpt plus/Pro Codex相关代充值订阅会员支持，可以查看：https://codexpro.vip/</strong></mark>
 
 
